@@ -1,3 +1,3 @@
 # Home page for my tech journal for SYS-255: System Admin and Network Services 1
 ## Modules
-1. [[SYS-255 Module 1: Overview + Lab Prep]]
+1. [[SYS-255 Module 1: Overview and Lab Prep]]
