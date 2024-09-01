@@ -1,1 +1,1 @@
-Introduction to the course and configuration of virtual macines
+Introduction to the course and configuration of virtual machines
