@@ -1,1 +1,1 @@
-testing
+Introduction to the course and configuration of virtual macines
