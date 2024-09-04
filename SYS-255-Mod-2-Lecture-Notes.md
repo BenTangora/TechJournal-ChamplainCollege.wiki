@@ -30,4 +30,12 @@
    * PTR (Not a FLZ): Pointer Record used to resolve IPv4 address to a name (reverse query)
    * MX: Mail Exchange used to identify the email servers for a domain
    * SRV: A service locator is used to locate services such as SIP servers, conference servers, or other services.
+* New Machine Process:
+   * Cable
+   * Net Configuration
+   * Create Local admin/groups/permissions
+   * rename hostname
+   * testing
+      * Ping LAN to WAN
+      * Ping LAN to LAN
 
