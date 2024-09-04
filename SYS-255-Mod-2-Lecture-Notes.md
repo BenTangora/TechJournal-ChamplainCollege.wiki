@@ -23,10 +23,11 @@
 * What is a domain
    * Jurisdiction/ownership/control
 * DNS Record Types
+   * Each machine should have at least two records for it PTR + Another kind.
    * A: Address Record used to resolve a name to an IPv4 address
    * CNAME: Canonical Name Record used to alias one name to another
    * AAAA: Address Record used to resolve a name to an IPv6 address
    * PTR (Not a FLZ): Pointer Record used to resolve IPv4 address to a name (reverse query)
-   * MX: Mail Exchange used to identify the emails servers for a domain
-   * SRV: Service locator used to locate services such as SIP servers, conference servers or other services.
-  * Each machine should have at least two records for it PTR + Another kind.
+   * MX: Mail Exchange used to identify the email servers for a domain
+   * SRV: A service locator is used to locate services such as SIP servers, conference servers, or other services.
+
