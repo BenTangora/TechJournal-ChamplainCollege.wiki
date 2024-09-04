@@ -16,4 +16,17 @@
    * Can:
       * Change/Edit Groups, Permission, and Users.
       * Change policies and configurations.
-* 
+* Core Services:
+   * Active Directory Domain Services (AD-DS)
+   * DNS
+   * DHCP
+* What is a domain
+   * Jurisdiction/ownership/control
+* DNS Record Types
+   * A: Address Record used to resolve a name to an IPv4 address
+   * CNAME: Canonical Name Record used to alias one name to another
+   * AAAA: Address Record used to resolve a name to an IPv6 address
+   * PTR (Not a FLZ): Pointer Record used to resolve IPv4 address to a name (reverse query)
+   * MX: Mail Exchange used to identify the emails servers for a domain
+   * SRV: Service locator used to locate services such as SIP servers, conference servers or other services.
+  * Each machine should have at least two records for it PTR + Another kind.
