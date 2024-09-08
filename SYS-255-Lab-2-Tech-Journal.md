@@ -1,7 +1,7 @@
 # Week 2 Tech Journal Terms
 1. Active Directory:
     * Description: 
-    * Source: []()
+    * Source: ["What is Active Directory?](https://www.quest.com/solutions/active-directory/what-is-active-directory.aspx)
 2. DNS:
     * Description: 
     * Source: []()
