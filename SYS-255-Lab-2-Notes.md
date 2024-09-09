@@ -47,7 +47,7 @@
             * Add to Domain Admins Group
          * Stand Creation
            * no adm and no groups.
-10. Wks joining yourname.local
+10.Wks joining yourname.local
    * Update preferred DNS server on wks to 10.0.5.5
    * Joining Domain:
       * Control Panel > System and Security > System > Properties > Change
