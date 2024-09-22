@@ -39,14 +39,11 @@ Key Words:
 
 DHCP Lab
 
-
-
 * Install and configure the DHCP Server
 * Reconfigure wks-1 to add a DHCIP client
 
 Securing SSH:
-
-	Ports 22:
+Ports 22:
 
 
 
