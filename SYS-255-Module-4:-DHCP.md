@@ -6,4 +6,4 @@ DHCP Server and Linux File Permissions
 * [[SYS-255 Lab 4 DHCP]]
 * [[SYS-255 Linux File Permissions]]
 * [[SYS-255 Securing SSH]]
-* [[SYS-2555 Mod 4 Tech Journal Entry]]
+* [[SYS-2555 Lab 4 Tech Journal Entry]]
