@@ -3,3 +3,4 @@
 1. [[SYS-255 Module 1: Overview and Lab Prep]]
 2. [[SYS-255 Module 2: DNS and ADDS Role]]
 3. [[SYS-255 Module 3: Linux]]
+4. [[SYS-255 Module 4: DHCP]]
