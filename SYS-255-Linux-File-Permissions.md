@@ -1,14 +1,15 @@
 ## File and User Permissions
 ### Users
-* add user account: adduser [username]
-* set password: passed [username]
+* add user account: adduser [user_name]
+* set password: passed [user_name]
 
 ### Add Groups
 * Add Group: groupadd [group_name]
-* Add to group: user addmod -aG [group_name] [username]
+* Add to group: user addmod -aG [group_name] [user_name]
 
 ### Permissions
-* Set Owner: Chown [username]
+* Set Owner: Chown [user_name] [file_name[
+* Set Group: chgrp [group_name] [file_name]
 * Change Permissions: CHMOD [method] [file_name]
    * Method: 
       * either (u)ser, (g)roup, or (o)thers. +/- RWX
