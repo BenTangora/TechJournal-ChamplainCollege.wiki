@@ -1,7 +1,10 @@
 ## Process
-1. Install DHCP
+1. Install DHCP and rsyslog
    * In a command line/console enter: sudo dnf install dhcp-server
    * Enter Yes and install
+   * In the command line/console enter: sudo dnf install rsyslog
+   * Enter Yes and install
+
 2. Configure DHCP
    * vi /etc/dhcp/dhcpd.conf
    * default-lease-time 3600;
