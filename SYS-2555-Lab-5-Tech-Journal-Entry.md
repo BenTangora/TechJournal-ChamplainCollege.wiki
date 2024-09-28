@@ -1,4 +1,5 @@
 ## My Game Plan
+Before:
 1. Study and review the previous labs
 
 On the day of:
