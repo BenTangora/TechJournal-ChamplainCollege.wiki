@@ -35,7 +35,8 @@
     * In Control Panel > Network > Adapter:
       * IP: 10.0.5.100
       * Set subnet mask to 255.255.255.0
-      * Default Gateway/Prefered DNS: 10.0.5.2
+      * Default Gateway: 10.0.5.2
+      * Prefered DNS: 10.0.5.2
     * Open google and go to https://LAN-IP-ADDR
       * Log into pfsense
       * Complete wizard
