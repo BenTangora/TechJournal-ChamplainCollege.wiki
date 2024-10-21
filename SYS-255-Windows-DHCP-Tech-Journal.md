@@ -29,6 +29,6 @@ Setting up and Installing DHCP on FS01
       * Activate Now
 4. Check DNS
    1. On WKS01 run:
-        ipconfig /release
-        ipconfig /renew
-        ipconfig /all
+      * ipconfig /release
+      * ipconfig /renew
+      * ipconfig /all
