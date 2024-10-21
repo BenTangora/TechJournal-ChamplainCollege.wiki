@@ -6,3 +6,4 @@
 4. [[SYS-255 Module 4: DHCP]]
 5. [[SYS-255 Module 5: ADDS and Group Policy]]
 6. [[SYS-255 Module 7: Server Core and File Services]]
+7. [[SYS-255 Module 8: Apache]]
