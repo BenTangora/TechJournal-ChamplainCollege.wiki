@@ -4,5 +4,6 @@ Apache
 
 ### Labs
 * [[SYS-255 Lab 8 Apache Loggin]]
-* [[SYS-255 Lab 8 Tech Journal]]
+* [[SYS-255 Lab 8 Tech Journal: Installing Apache]]
+* [[SYS-255 Lab 8 Tech Journal: Linux Domain Join]]
 * [[SYS-255 Windows DHCP Tech Journal]]
